@@ -1,0 +1,33 @@
+{
+  "name": "aura-engine",
+  "version": "1.0.0",
+  "description": "Backend API for Aura Engine inventory management system.",
+  "type": "module",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js",
+    "seed": "node server/seed/seedProducts.js"
+  },
+  "keywords": [ "nodejs",
+  "express",
+  "mongodb",
+  "inventory",
+  "rest-api"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "compression": "^1.8.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "helmet": "^8.3.0",
+    "joi": "^18.2.3",
+    "mongoose": "^9.9.1",
+    "morgan": "^1.11.0"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.5.0",
+    "nodemon": "^3.1.14"
+  }
+}
