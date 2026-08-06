@@ -3,7 +3,17 @@ import Product from "../models/Product.js";
 export const getAnalytics = async (req, res) => {
     try {
 
+        /* ----------------------------------
+           Reserved for Future Filters
+        ----------------------------------- */
+
+        const matchStage = {};
+
         const analytics = await Product.aggregate([
+
+            {
+                $match: matchStage
+            },
 
             {
                 $group: {
@@ -61,7 +71,7 @@ export const getAnalytics = async (req, res) => {
             {
                 $sort: {
                     totalInventoryValue: -1,
-                    category:1
+                    category: 1
                 }
             }
 
